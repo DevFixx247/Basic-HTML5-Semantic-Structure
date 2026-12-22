@@ -4,7 +4,7 @@ A clean, beginner-friendly visual guide and starter boilerplate demonstrating **
 
 ---
 
-🔗 **Live Preview:** https://github.io
+🔗 **Live Preview:** [See Preview](https://devfixx247.github.io/Basic-HTML5-Semantic-Structure/)
 
 
 ## 📌 Overview
