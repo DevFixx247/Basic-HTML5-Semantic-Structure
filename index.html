@@ -6,12 +6,14 @@
   <title>HTML5 Semantic Layout | DevFixx Studio</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
-    body {
-      max-width: 900px;
-      margin: 20px auto;
+     body {
+      width: 100%;
+      min-height: 100vh;
+      padding: 16px;
       display: grid;
       gap: 12px;
       grid-template-columns: 1.3fr 1fr;
+      grid-template-rows: auto auto 1fr 1fr auto;
       grid-template-areas:
         "header  header"
         "nav     nav"
